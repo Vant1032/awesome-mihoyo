@@ -656,6 +656,8 @@ B站话题：[原神摄影大赛](https://www.bilibili.com/v/topic/detail/?topic
 
 Silly Wisher: [Google Play](https://play.google.com/store/apps/details?id=com.sketchi.sillywisher)  [App Store](https://apps.apple.com/lv/app/silly-wisher/id6444465724)
 
+Teyvillion: [Web](https://teyvillion.io/)（原神每日冷门答案问答游戏，英文，免费，无需账号）
+
 ## 同人AI
 
 [Stardust_减-AI语音](https://www.bilibili.com/video/BV18E421371Q)
