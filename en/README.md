@@ -664,6 +664,8 @@ Here is HOYO-MiX on various platforms.
 
 Silly Wisher  [Google Play](https://play.google.com/store/apps/details?id=com.sketchi.sillywisher)  [AppStore](https://apps.apple.com/lv/app/silly-wisher/id6444465724)
 
+Teyvillion  [Web](https://teyvillion.io/) (daily Genshin Impact rarity quiz: 7 prompts, 25s each, rarer correct answers score more; free, no account; unofficial)
+
 ## Fan-made AI
 
 [Stardust_减-AI Voice](https://www.bilibili.com/video/BV18E421371Q)
